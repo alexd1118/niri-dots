@@ -13,9 +13,12 @@ pipewire wireplumber pavucontrol playerctl brightnessctl \
 xdg-desktop-portal xdg-desktop-portal-gtk \
 thunar gvfs udiskie ntfs-3g \
 polkit-gnome \
-ttf-jetbrains-mono-nerd noto-fonts noto-fonts-emoji
+ttf-jetbrains-mono-nerd noto-fonts noto-fonts-emoji.
 
-Yay install
+The only ones required are pipewire wireplumber pavucontrol playerctl brightnessctl xdg-desktop-portal ttf-jetbrains-mono-nerd noto-fonts noto-fonts-emoji niri wyaland waybar mako foot
+
+
+Yay installation
 doas pacman -S --needed git base-devel
 
 git clone https://aur.archlinux.org/yay.git
