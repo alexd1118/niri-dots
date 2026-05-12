@@ -1,0 +1,30 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 30,
+
+  "modules-left": ["niri/workspaces"],
+  "modules-center": ["clock"],
+  "modules-right": [
+    "pulseaudio",
+    "network",
+    "battery"
+  ],
+
+  "clock": {
+    "format": "{:%a %H:%M}"
+  },
+
+  "battery": {
+    "format": "{capacity}%"
+  },
+
+  "network": {
+    "format-wifi": "wifi",
+    "format-ethernet": "eth"
+  },
+
+  "pulseaudio": {
+    "format": "vol {volume}%"
+  }
+}
